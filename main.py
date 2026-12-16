@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Tiny Apology Day: before noon, send the 9-word sorry "
-    "you've owed since March. No explaining. Add cake."
+    "Leftovers' Prom: at 7:03 p.m., put Tuesday's rice in the good bowl, "
+    "add a candle, and let it choose the playlist."
 )
 
 
